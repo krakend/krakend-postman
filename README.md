@@ -6,12 +6,14 @@ Generates a Postman collection from a KrakenD configuration, with one request pe
 - **Config namespace:** `documentation/postman`
 - **Go module:** `github.com/krakend/krakend-postman/v4`
 
-> [!NOTE]
-> **Using KrakenD Enterprise?** You don't need this repository. The generator is built into the binary as `krakend generate postman`: see the [documentation](https://www.krakend.io/docs/enterprise/developer/postman/).
+> [!IMPORTANT]
+> **This library is open source, but the feature is only built into [KrakenD Enterprise](https://www.krakend.io/enterprise/).** KrakenD Community Edition doesn't include it: the `krakend generate postman` command isn't available, and CE ignores the `documentation/postman` namespace.
+>
+> **Using KrakenD Enterprise?** You don't need this repository. Run `krakend generate postman` as the [documentation](https://www.krakend.io/docs/enterprise/developer/postman/) explains.
 
 ## For Go developers
 
-This is a component for the [Lura Project](https://luraproject.org/), the open source framework KrakenD is built on. To use it in your own Lura-based gateway:
+The library itself is Apache 2.0 and works with the [Lura Project](https://luraproject.org/), the open source framework KrakenD is built on. To use it in your own Lura-based gateway or tooling:
 
 ```bash
 go get github.com/krakend/krakend-postman/v4
@@ -19,7 +21,7 @@ go get github.com/krakend/krakend-postman/v4
 
 ## Contributing
 
-Bug reports and pull requests are welcome in this repository. For questions about using KrakenD, see the [documentation](https://www.krakend.io/docs/) or open an issue in [KrakenD CE](https://github.com/krakend/krakend-ce/issues).
+Bug reports and pull requests for the library are welcome in this repository. For questions about the `krakend generate postman` command, KrakenD Enterprise customers should use their usual [Enterprise support](https://www.krakend.io/support/) channel.
 
 ## License
 
